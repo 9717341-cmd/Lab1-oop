@@ -1,0 +1,60 @@
+Student ІванПетренко
+{ "firstname": "Іван",
+"lastname": "Петренко",
+"knowledgeLevel": "10",
+"course": "5",
+"studentId": "KB123456",
+"servedInArmy": "yes",
+"militaryId": "АА123456",
+"recitedPoems": "2"};
+Student ОленаКоваль
+{ "firstname": "Олена",
+"lastname": "Коваль",
+"knowledgeLevel": "12",
+"course": "5",
+"studentId": "KB654321",
+"servedInArmy": "no",
+"militaryId": "",
+"recitedPoems": "5"};
+Student АндрійШевчук
+{ "firstname": "Андрій",
+"lastname": "Шевчук",
+"knowledgeLevel": "7",
+"course": "5",
+"studentId": "KB111222",
+"servedInArmy": "yes",
+"militaryId": "ВК778899",
+"recitedPoems": "0"};
+Student МаксимБондар
+{ "firstname": "Максим",
+"lastname": "Бондар",
+"knowledgeLevel": "4",
+"course": "3",
+"studentId": "KB333444",
+"servedInArmy": "yes",
+"militaryId": "АБ445566",
+"recitedPoems": "1"};
+FootballPlayer ОлегМельник
+{ "firstname": "Олег",
+"lastname": "Мельник",
+"knowledgeLevel": "3",
+"license": "FP-100200",
+"team": "Динамо",
+"matches": "40",
+"goals": "12"};
+Lawyer ТетянаПетренко
+{ "firstname": "Тетяна",
+"lastname": "Петренко",
+"knowledgeLevel": "20",
+"licenseNumber": "UA12345",
+"specialization": "Сімейне право",
+"casesWon": "31",
+"recitedPoems": "8"};
+Lawyer ДмитроЛисенко
+{ "firstname": "Дмитро",
+"lastname": "Лисенко",
+"knowledgeLevel": "15",
+"licenseNumber": "UA54321",
+"specialization": "",
+"casesWon": "9",
+"recitedPoems": "0"};
